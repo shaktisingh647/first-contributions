@@ -8,7 +8,7 @@
 
 _Եթե հրամանի պատուհանը (command line) ձեզ հարմար չէ, [ահա ուղեցույցներ գրաֆիկական ինտերֆեյսի (GUI) կիրառմամբ.](#Ուղեցույցներ-այլ-գործիքների-կիրառմամբ)_
 
-<img align="right" width="300" src="https://firstcontributions.github.io/assets/Readme/fork.png" alt="fork this repository" />
+<img align="right" width="300" src="https://firstcontributions.github.io/assets/Readme/fork.png" alt="ճյուղավորել այս պահեստը" />
 
 #### Եթե դուք չունեք git ձեր մեքենայի վրա, [տեղադրեք այն](https://help.github.com/articles/set-up-git/)
 
@@ -19,23 +19,24 @@ _Եթե հրամանի պատուհանը (command line) ձեզ հարմար չ�
 
 ## Կլոնավորեք պահոցը
 
-<img align="right" width="300" src="https://firstcontributions.github.io/assets/Readme/clone.png" alt="clone this repository" />
+<img align="right" width="300" src="https://firstcontributions.github.io/assets/Readme/clone.png" alt="կրկնօրինակել այս պահեստը" />
 
 Հիմա կլոնավորեք պահոցը ձեր համակարգչում: Հղումը պատճենելու համար սեղմեք `clone` կոճակը, այնուհետև `copy to clipboard` կոճակը:
 
 Բացեք տերմինալը և գործարկեք հետևյալ git հրամանը.
 
-```
+```bash
 git clone "url you just copied"
 ```
 
 Որտեղ "url you just copied"-ը (առանց չակերտների) ձեր պահոցի հղումն է (այս նախագծի ձեր ճյուղավորումը). Հետևեք քայլերին, որպեսզի ստանաք հղումը.
 
-<img align="right" width="300" src="https://firstcontributions.github.io/assets/Readme/copy-to-clipboard.png" alt="copy URL to clipboard" />
+<img align="right" width="300" src="https://firstcontributions.github.io/assets/Readme/copy-to-clipboard.png" alt="cպատճենել URL-ը սեղմատախտակին
+" />
 
 Օրինակ՝
 
-```
+```bash
 git clone https://github.com/this-is-you/first-contributions.git
 ```
 
@@ -45,19 +46,19 @@ git clone https://github.com/this-is-you/first-contributions.git
 
 Մուտք գործեք ձեր համակարգչում գտնվող պահոցը, եթե արդեն այնտեղ չեք։
 
-```
+```bash
 cd first-contributions
 ```
 
 Հիմա ստեղծեք նոր ճյուղ՝ օգտագործելով `git checkout` հրամանը․
 
-```
+```bash
 git checkout -b <add-your-name>
 ```
 
 Օրինակ՝
 
-```
+```bash
 git checkout -b add-alonzo-church
 ```
 
@@ -71,13 +72,13 @@ git checkout -b add-alonzo-church
 
 Ավելացրեք այդ փոփոխությունները այն ճյուղին, որը հենց նոր ստեղծեցիք՝ օգտագործելով `git add` հրամանը.
 
-```
+```bash
 git add Contributors.md
 ```
 
 Այժմ գործադրեք այս փոփոխությունները `git commit` հրամանով.
 
-```
+```bash
 git commit -m "Add <your-name> to Contributors list"
 ```
 
@@ -87,7 +88,7 @@ git commit -m "Add <your-name> to Contributors list"
 
 Push արեք ձեր փոփոխությունները `git push` հրամանով․
 
-```
+```bash
 git push origin <add-your-name>
 ```
 
@@ -99,7 +100,7 @@ git push origin <add-your-name>
 - ### Authentication Error
      <pre>remote: Support for password authentication was removed on August 13, 2021. Please use a personal access token instead.
   remote: Please see https://github.blog/2020-12-15-token-authentication-requirements-for-git-operations/ for more information.
-  fatal: Authentication failed for 'https://github.com/<your-username>/first-contributions.git/'</pre>
+  fatal: Authentication failed for 'https://github.com/&lt;your-username&gt;/first-contributions.git/'</pre>
   Go to [GitHub's tutorial](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) on generating and configuring an SSH key to your account.
 
 </details>
@@ -108,11 +109,11 @@ git push origin <add-your-name>
 
 Եթե այցելեք ձեր GitHub պահոցը, կտեսնեք `Compare & pull request` կոճակը։ Սեղմեք այդ կոճակը։
 
-<img style="float: right;" src="https://firstcontributions.github.io/assets/Readme/compare-and-pull.png" alt="create a pull request" />
+<img style="float: right;" src="https://firstcontributions.github.io/assets/Readme/compare-and-pull.png" alt="ստեղծել pull request" />
 
 Ապա հաստատեք pull հարցումը:
 
-<img style="float: right;" src="https://firstcontributions.github.io/assets/Readme/submit-pull-request.png" alt="submit pull request" />
+<img style="float: right;" src="https://firstcontributions.github.io/assets/Readme/submit-pull-request.png" alt="Ներկայացնել pull request" />
 
 Շուտով ես կմիավորեմ ձեր բոլոր փոփոխությունները այս նախագծի գլխավոր մասնաճյուղի մեջ: Փոփոխությունները միաձուլվելուց հետո դուք կստանաք ծանուցող նամակ:
 
